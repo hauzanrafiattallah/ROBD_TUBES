@@ -1,0 +1,26 @@
+# =============================================================================
+# Requirements untuk QA System Rumah Sakit Sehat Selalu (OpenSearch + RAG)
+# =============================================================================
+
+# OpenSearch client
+opensearch-py==2.6.0
+
+# Data manipulation
+pandas==2.2.2
+numpy==1.26.4
+
+# Embedding model
+sentence-transformers==2.7.0
+torch==2.3.0
+
+# Notebook & visualization
+jupyter==1.0.0
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# GUI
+streamlit==1.35.0
+
+# Utility
+tqdm==4.66.4
+python-dotenv==1.0.1

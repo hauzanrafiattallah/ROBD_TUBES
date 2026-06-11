@@ -1,0 +1,656 @@
+[
+  {
+    "id": "DOC-001",
+    "tipe": "dokter",
+    "nama": "dr. Andi Pratama, Sp.PD",
+    "spesialisasi": "Penyakit Dalam",
+    "pengalaman_tahun": 12,
+    "jadwal_praktek": "Senin-Jumat 08:00-14:00",
+    "ruang": "Poliklinik Penyakit Dalam Lt. 2",
+    "deskripsi": "dr. Andi Pratama, Sp.PD adalah dokter spesialis penyakit dalam dengan pengalaman 12 tahun. Beliau menangani kasus diabetes, hipertensi, gangguan pencernaan, dan penyakit infeksi pada orang dewasa. Praktek di Rumah Sakit Sehat Selalu setiap Senin sampai Jumat pukul 08:00-14:00 di Poliklinik Penyakit Dalam Lantai 2."
+  },
+  {
+    "id": "DOC-002",
+    "tipe": "dokter",
+    "nama": "dr. Bella Anggraini, Sp.A",
+    "spesialisasi": "Anak",
+    "pengalaman_tahun": 8,
+    "jadwal_praktek": "Senin-Sabtu 09:00-15:00",
+    "ruang": "Poliklinik Anak Lt. 3",
+    "deskripsi": "dr. Bella Anggraini, Sp.A adalah dokter spesialis anak dengan pengalaman 8 tahun yang menangani imunisasi, tumbuh kembang anak, demam, batuk, pilek, diare, serta penyakit infeksi pada bayi dan balita. Praktek setiap Senin sampai Sabtu pukul 09:00-15:00 di Poliklinik Anak Lantai 3."
+  },
+  {
+    "id": "DOC-003",
+    "tipe": "dokter",
+    "nama": "dr. Candra Wijaya, Sp.JP",
+    "spesialisasi": "Jantung dan Pembuluh Darah",
+    "pengalaman_tahun": 15,
+    "jadwal_praktek": "Selasa-Kamis 10:00-16:00",
+    "ruang": "Poliklinik Jantung Lt. 4",
+    "deskripsi": "dr. Candra Wijaya, Sp.JP merupakan dokter spesialis jantung dan pembuluh darah berpengalaman 15 tahun. Menangani penyakit jantung koroner, aritmia, gagal jantung, hipertensi berat, dan pemeriksaan EKG. Praktek setiap Selasa sampai Kamis pukul 10:00-16:00 di Poliklinik Jantung Lantai 4."
+  },
+  {
+    "id": "DOC-004",
+    "tipe": "dokter",
+    "nama": "dr. Dewi Lestari, Sp.OG",
+    "spesialisasi": "Obstetri dan Ginekologi",
+    "pengalaman_tahun": 10,
+    "jadwal_praktek": "Senin-Jumat 13:00-19:00",
+    "ruang": "Poliklinik Kandungan Lt. 3",
+    "deskripsi": "dr. Dewi Lestari, Sp.OG adalah dokter spesialis kandungan dan kebidanan dengan pengalaman 10 tahun. Menangani kehamilan, USG kandungan, persalinan normal dan caesar, gangguan menstruasi, serta KB. Praktek setiap Senin sampai Jumat pukul 13:00-19:00 di Poliklinik Kandungan Lantai 3."
+  },
+  {
+    "id": "DOC-005",
+    "tipe": "dokter",
+    "nama": "dr. Eko Suryanto, Sp.B",
+    "spesialisasi": "Bedah Umum",
+    "pengalaman_tahun": 14,
+    "jadwal_praktek": "Senin, Rabu, Jumat 08:00-14:00",
+    "ruang": "Poliklinik Bedah Lt. 2",
+    "deskripsi": "dr. Eko Suryanto, Sp.B adalah dokter spesialis bedah umum dengan pengalaman 14 tahun. Menangani operasi appendicitis (usus buntu), hernia, benjolan tumor jinak, luka kronis, dan bedah minor. Praktek setiap Senin, Rabu, dan Jumat pukul 08:00-14:00 di Poliklinik Bedah Lantai 2."
+  },
+  {
+    "id": "DOC-006",
+    "tipe": "dokter",
+    "nama": "dr. Farah Nadhifa, Sp.M",
+    "spesialisasi": "Mata",
+    "pengalaman_tahun": 7,
+    "jadwal_praktek": "Selasa-Sabtu 09:00-15:00",
+    "ruang": "Poliklinik Mata Lt. 2",
+    "deskripsi": "dr. Farah Nadhifa, Sp.M adalah dokter spesialis mata dengan pengalaman 7 tahun. Menangani katarak, glaukoma, mata minus, mata plus, infeksi mata, dan pemeriksaan refraksi. Praktek setiap Selasa sampai Sabtu pukul 09:00-15:00 di Poliklinik Mata Lantai 2."
+  },
+  {
+    "id": "DOC-007",
+    "tipe": "dokter",
+    "nama": "dr. Gilang Ramadhan, Sp.S",
+    "spesialisasi": "Saraf",
+    "pengalaman_tahun": 11,
+    "jadwal_praktek": "Senin-Kamis 11:00-17:00",
+    "ruang": "Poliklinik Saraf Lt. 4",
+    "deskripsi": "dr. Gilang Ramadhan, Sp.S adalah dokter spesialis saraf dengan pengalaman 11 tahun. Menangani stroke, migrain, vertigo, epilepsi, neuropati diabetik, dan nyeri saraf. Praktek setiap Senin sampai Kamis pukul 11:00-17:00 di Poliklinik Saraf Lantai 4."
+  },
+  {
+    "id": "DOC-008",
+    "tipe": "dokter",
+    "nama": "drg. Hana Permatasari",
+    "spesialisasi": "Gigi Umum",
+    "pengalaman_tahun": 6,
+    "jadwal_praktek": "Senin-Sabtu 08:00-16:00",
+    "ruang": "Poliklinik Gigi Lt. 1",
+    "deskripsi": "drg. Hana Permatasari adalah dokter gigi umum dengan pengalaman 6 tahun. Melayani pembersihan karang gigi (scaling), tambal gigi, cabut gigi, perawatan saluran akar, serta pemasangan gigi palsu. Praktek setiap Senin sampai Sabtu pukul 08:00-16:00 di Poliklinik Gigi Lantai 1."
+  },
+  {
+    "id": "DOC-009",
+    "tipe": "dokter",
+    "nama": "dr. Indra Maulana, Sp.THT-KL",
+    "spesialisasi": "THT-KL",
+    "pengalaman_tahun": 9,
+    "jadwal_praktek": "Selasa-Jumat 13:00-19:00",
+    "ruang": "Poliklinik THT Lt. 2",
+    "deskripsi": "dr. Indra Maulana, Sp.THT-KL adalah dokter spesialis Telinga Hidung Tenggorok-Kepala Leher dengan pengalaman 9 tahun. Menangani sinusitis, otitis (infeksi telinga), tonsilitis (radang amandel), gangguan pendengaran, dan vertigo. Praktek setiap Selasa sampai Jumat pukul 13:00-19:00 di Poliklinik THT Lantai 2."
+  },
+  {
+    "id": "DOC-010",
+    "tipe": "dokter",
+    "nama": "dr. Joko Santoso",
+    "spesialisasi": "Dokter Umum",
+    "pengalaman_tahun": 5,
+    "jadwal_praktek": "Setiap Hari 24 Jam (Shift)",
+    "ruang": "IGD Lt. 1",
+    "deskripsi": "dr. Joko Santoso adalah dokter umum dengan pengalaman 5 tahun yang bertugas di Instalasi Gawat Darurat (IGD). Menangani kasus kegawatdaruratan seperti kecelakaan, demam tinggi, sesak napas akut, dan kondisi darurat lainnya. Tersedia 24 jam dalam sistem shift di IGD Lantai 1."
+  },
+  {
+    "id": "PAS-001",
+    "tipe": "pasien",
+    "nama": "Budi Hartono",
+    "umur": 45,
+    "jenis_kelamin": "Laki-laki",
+    "alamat": "Jl. Mawar No. 12, Jakarta Selatan",
+    "no_rekam_medis": "RM-2024-00001",
+    "diagnosa_utama": "Diabetes Melitus Tipe 2 dan Hipertensi",
+    "deskripsi": "Pasien Budi Hartono, laki-laki berusia 45 tahun, dengan nomor rekam medis RM-2024-00001 didiagnosa Diabetes Melitus Tipe 2 dan Hipertensi. Pasien rutin kontrol setiap bulan ke Poliklinik Penyakit Dalam dengan dr. Andi Pratama, Sp.PD. Beralamat di Jl. Mawar No. 12, Jakarta Selatan."
+  },
+  {
+    "id": "PAS-002",
+    "tipe": "pasien",
+    "nama": "Citra Lestari",
+    "umur": 28,
+    "jenis_kelamin": "Perempuan",
+    "alamat": "Jl. Melati No. 8, Jakarta Pusat",
+    "no_rekam_medis": "RM-2024-00002",
+    "diagnosa_utama": "Kehamilan G1P0A0 28 minggu",
+    "deskripsi": "Pasien Citra Lestari, perempuan berusia 28 tahun, dengan nomor rekam medis RM-2024-00002 sedang menjalani kehamilan pertama (G1P0A0) usia kehamilan 28 minggu. Kontrol kehamilan rutin di Poliklinik Kandungan dengan dr. Dewi Lestari, Sp.OG. Beralamat di Jl. Melati No. 8, Jakarta Pusat."
+  },
+  {
+    "id": "PAS-003",
+    "tipe": "pasien",
+    "nama": "Doni Setiawan",
+    "umur": 7,
+    "jenis_kelamin": "Laki-laki",
+    "alamat": "Jl. Anggrek No. 5, Jakarta Timur",
+    "no_rekam_medis": "RM-2024-00003",
+    "diagnosa_utama": "Demam Berdarah Dengue",
+    "deskripsi": "Pasien anak Doni Setiawan, laki-laki berusia 7 tahun, dengan nomor rekam medis RM-2024-00003 didiagnosa Demam Berdarah Dengue (DBD). Dirawat inap di ruang anak selama 5 hari dengan dokter penanggung jawab dr. Bella Anggraini, Sp.A. Beralamat di Jl. Anggrek No. 5, Jakarta Timur."
+  },
+  {
+    "id": "PAS-004",
+    "tipe": "pasien",
+    "nama": "Endah Wulandari",
+    "umur": 60,
+    "jenis_kelamin": "Perempuan",
+    "alamat": "Jl. Kenanga No. 21, Jakarta Barat",
+    "no_rekam_medis": "RM-2024-00004",
+    "diagnosa_utama": "Penyakit Jantung Koroner",
+    "deskripsi": "Pasien Endah Wulandari, perempuan berusia 60 tahun, dengan nomor rekam medis RM-2024-00004 didiagnosa Penyakit Jantung Koroner (PJK). Pasien menjalani pemeriksaan EKG dan Echocardiography rutin dengan dr. Candra Wijaya, Sp.JP. Beralamat di Jl. Kenanga No. 21, Jakarta Barat."
+  },
+  {
+    "id": "PAS-005",
+    "tipe": "pasien",
+    "nama": "Fajar Nugroho",
+    "umur": 35,
+    "jenis_kelamin": "Laki-laki",
+    "alamat": "Jl. Dahlia No. 17, Depok",
+    "no_rekam_medis": "RM-2024-00005",
+    "diagnosa_utama": "Apendisitis Akut",
+    "deskripsi": "Pasien Fajar Nugroho, laki-laki berusia 35 tahun, dengan nomor rekam medis RM-2024-00005 didiagnosa Apendisitis Akut (radang usus buntu). Telah menjalani operasi appendectomy oleh dr. Eko Suryanto, Sp.B dan rawat inap selama 3 hari. Beralamat di Jl. Dahlia No. 17, Depok."
+  },
+  {
+    "id": "LAY-001",
+    "tipe": "layanan",
+    "nama_layanan": "Instalasi Gawat Darurat (IGD)",
+    "kategori": "Layanan Darurat",
+    "jam_operasional": "24 jam setiap hari",
+    "lokasi": "Lantai 1, dekat pintu utama",
+    "biaya_estimasi": "Rp 250.000 - Rp 1.500.000",
+    "deskripsi": "Instalasi Gawat Darurat (IGD) Rumah Sakit Sehat Selalu beroperasi 24 jam setiap hari untuk menangani kasus kegawatdaruratan medis seperti kecelakaan, serangan jantung, sesak napas akut, demam tinggi, dan trauma. Berlokasi di Lantai 1 dekat pintu utama dengan estimasi biaya Rp 250.000 sampai Rp 1.500.000 tergantung tindakan."
+  },
+  {
+    "id": "LAY-002",
+    "tipe": "layanan",
+    "nama_layanan": "Rawat Inap",
+    "kategori": "Layanan Inap",
+    "jam_operasional": "24 jam",
+    "lokasi": "Lantai 5-7",
+    "biaya_estimasi": "Rp 500.000 - Rp 3.000.000 per hari",
+    "deskripsi": "Layanan Rawat Inap Rumah Sakit Sehat Selalu tersedia di Lantai 5 sampai Lantai 7 dengan kelas VIP, Kelas 1, Kelas 2, dan Kelas 3. Biaya kamar berkisar Rp 500.000 sampai Rp 3.000.000 per hari tergantung kelas. Tersedia fasilitas AC, TV, kamar mandi dalam, dan layanan perawat 24 jam."
+  },
+  {
+    "id": "LAY-003",
+    "tipe": "layanan",
+    "nama_layanan": "Laboratorium Klinik",
+    "kategori": "Penunjang Medis",
+    "jam_operasional": "Senin-Sabtu 07:00-21:00, Minggu 08:00-14:00",
+    "lokasi": "Lantai 1",
+    "biaya_estimasi": "Rp 50.000 - Rp 800.000",
+    "deskripsi": "Laboratorium Klinik Rumah Sakit Sehat Selalu menyediakan pemeriksaan darah lengkap, urine, feses, gula darah, kolesterol, asam urat, fungsi hati, fungsi ginjal, dan tes COVID-19. Beroperasi Senin sampai Sabtu pukul 07:00-21:00 dan Minggu pukul 08:00-14:00 di Lantai 1 dengan biaya Rp 50.000 sampai Rp 800.000."
+  },
+  {
+    "id": "LAY-004",
+    "tipe": "layanan",
+    "nama_layanan": "Radiologi",
+    "kategori": "Penunjang Medis",
+    "jam_operasional": "Senin-Sabtu 08:00-20:00",
+    "lokasi": "Lantai 1",
+    "biaya_estimasi": "Rp 150.000 - Rp 2.500.000",
+    "deskripsi": "Layanan Radiologi Rumah Sakit Sehat Selalu menyediakan pemeriksaan Rontgen (X-Ray), USG (Ultrasonografi), CT-Scan, dan MRI. Beroperasi setiap Senin sampai Sabtu pukul 08:00-20:00 di Lantai 1. Estimasi biaya Rontgen Rp 150.000, USG Rp 350.000, CT-Scan Rp 1.500.000, dan MRI Rp 2.500.000."
+  },
+  {
+    "id": "LAY-005",
+    "tipe": "layanan",
+    "nama_layanan": "Apotek",
+    "kategori": "Farmasi",
+    "jam_operasional": "24 jam",
+    "lokasi": "Lantai 1",
+    "biaya_estimasi": "Sesuai resep",
+    "deskripsi": "Apotek Rumah Sakit Sehat Selalu beroperasi 24 jam di Lantai 1 menyediakan obat resep dan obat bebas. Menerima pembayaran tunai, debit, kredit, BPJS Kesehatan, dan asuransi swasta. Tersedia layanan konsultasi apoteker untuk informasi obat."
+  },
+  {
+    "id": "LAY-006",
+    "tipe": "layanan",
+    "nama_layanan": "Medical Check Up (MCU)",
+    "kategori": "Layanan Preventif",
+    "jam_operasional": "Senin-Sabtu 07:00-12:00",
+    "lokasi": "Lantai 2",
+    "biaya_estimasi": "Rp 850.000 - Rp 5.000.000",
+    "deskripsi": "Layanan Medical Check Up (MCU) Rumah Sakit Sehat Selalu menyediakan paket pemeriksaan kesehatan komprehensif mulai dari paket basic Rp 850.000, standard Rp 1.500.000, executive Rp 3.000.000, dan premium Rp 5.000.000. Beroperasi setiap Senin sampai Sabtu pukul 07:00-12:00 di Lantai 2."
+  },
+  {
+    "id": "LAY-007",
+    "tipe": "layanan",
+    "nama_layanan": "Fisioterapi",
+    "kategori": "Rehabilitasi Medis",
+    "jam_operasional": "Senin-Sabtu 08:00-17:00",
+    "lokasi": "Lantai 3",
+    "biaya_estimasi": "Rp 100.000 - Rp 350.000 per sesi",
+    "deskripsi": "Layanan Fisioterapi Rumah Sakit Sehat Selalu menangani rehabilitasi pasca stroke, cedera olahraga, nyeri punggung, nyeri sendi, dan terapi pasca operasi. Beroperasi Senin sampai Sabtu pukul 08:00-17:00 di Lantai 3 dengan biaya Rp 100.000 sampai Rp 350.000 per sesi."
+  },
+  {
+    "id": "LAY-008",
+    "tipe": "layanan",
+    "nama_layanan": "Hemodialisis (Cuci Darah)",
+    "kategori": "Layanan Khusus",
+    "jam_operasional": "Senin-Sabtu Shift Pagi dan Sore",
+    "lokasi": "Lantai 4",
+    "biaya_estimasi": "Rp 800.000 - Rp 1.200.000 per sesi",
+    "deskripsi": "Unit Hemodialisis (cuci darah) Rumah Sakit Sehat Selalu melayani pasien gagal ginjal kronik. Tersedia 20 mesin hemodialisis dengan jadwal shift pagi dan sore Senin sampai Sabtu di Lantai 4. Biaya per sesi Rp 800.000 sampai Rp 1.200.000, dapat menggunakan BPJS Kesehatan."
+  },
+  {
+    "id": "OBT-001",
+    "tipe": "obat",
+    "nama_obat": "Metformin 500mg",
+    "kategori": "Antidiabetes",
+    "bentuk_sediaan": "Tablet",
+    "indikasi": "Diabetes Melitus Tipe 2",
+    "harga": "Rp 500/tablet",
+    "deskripsi": "Metformin 500mg adalah obat antidiabetes oral yang digunakan untuk mengontrol kadar gula darah pada pasien Diabetes Melitus Tipe 2. Tersedia dalam bentuk tablet dengan harga Rp 500 per tablet di Apotek Rumah Sakit Sehat Selalu. Diminum setelah makan untuk mengurangi efek samping gangguan pencernaan."
+  },
+  {
+    "id": "OBT-002",
+    "tipe": "obat",
+    "nama_obat": "Amlodipine 10mg",
+    "kategori": "Antihipertensi",
+    "bentuk_sediaan": "Tablet",
+    "indikasi": "Hipertensi",
+    "harga": "Rp 1.500/tablet",
+    "deskripsi": "Amlodipine 10mg adalah obat antihipertensi golongan calcium channel blocker untuk menurunkan tekanan darah tinggi. Tersedia dalam bentuk tablet dengan harga Rp 1.500 per tablet di Apotek Rumah Sakit Sehat Selalu. Diminum sekali sehari pada waktu yang sama setiap hari."
+  },
+  {
+    "id": "OBT-003",
+    "tipe": "obat",
+    "nama_obat": "Paracetamol 500mg",
+    "kategori": "Analgesik-Antipiretik",
+    "bentuk_sediaan": "Tablet",
+    "indikasi": "Demam dan nyeri ringan-sedang",
+    "harga": "Rp 300/tablet",
+    "deskripsi": "Paracetamol 500mg adalah obat analgesik dan antipiretik untuk meredakan demam serta nyeri ringan sampai sedang seperti sakit kepala dan nyeri otot. Tersedia dalam bentuk tablet dengan harga Rp 300 per tablet di Apotek Rumah Sakit Sehat Selalu. Aman digunakan untuk dewasa dan anak sesuai dosis."
+  },
+  {
+    "id": "OBT-004",
+    "tipe": "obat",
+    "nama_obat": "Amoxicillin 500mg",
+    "kategori": "Antibiotik",
+    "bentuk_sediaan": "Kapsul",
+    "indikasi": "Infeksi bakteri",
+    "harga": "Rp 1.000/kapsul",
+    "deskripsi": "Amoxicillin 500mg adalah antibiotik golongan penisilin untuk mengobati infeksi bakteri seperti infeksi saluran pernapasan, infeksi saluran kemih, dan infeksi kulit. Tersedia dalam bentuk kapsul dengan harga Rp 1.000 per kapsul di Apotek Rumah Sakit Sehat Selalu. Harus dihabiskan sesuai resep dokter."
+  },
+  {
+    "id": "OBT-005",
+    "tipe": "obat",
+    "nama_obat": "Omeprazole 20mg",
+    "kategori": "PPI (Proton Pump Inhibitor)",
+    "bentuk_sediaan": "Kapsul",
+    "indikasi": "Gangguan asam lambung",
+    "harga": "Rp 2.000/kapsul",
+    "deskripsi": "Omeprazole 20mg adalah obat penghambat pompa proton (PPI) untuk mengatasi gangguan asam lambung seperti GERD, tukak lambung, dan gastritis. Tersedia dalam bentuk kapsul dengan harga Rp 2.000 per kapsul di Apotek Rumah Sakit Sehat Selalu. Diminum 30 menit sebelum makan."
+  },
+  {
+    "id": "FAQ-001",
+    "tipe": "informasi",
+    "topik": "Jam Besuk Pasien",
+    "judul": "Jam Besuk Pasien Rawat Inap",
+    "deskripsi": "Jam besuk pasien rawat inap di Rumah Sakit Sehat Selalu dibuka dua kali sehari yaitu pukul 11:00-13:00 dan pukul 17:00-20:00 setiap hari. Maksimal 2 orang pengunjung per pasien dalam satu waktu. Anak di bawah 12 tahun tidak diperkenankan masuk ruang rawat inap kecuali dengan izin khusus. Pengunjung wajib menggunakan masker dan mencuci tangan."
+  },
+  {
+    "id": "FAQ-002",
+    "tipe": "informasi",
+    "topik": "Pendaftaran Pasien",
+    "judul": "Cara Pendaftaran Pasien Baru",
+    "deskripsi": "Pendaftaran pasien baru di Rumah Sakit Sehat Selalu dapat dilakukan secara online melalui website www.rssehatselalu.id atau aplikasi mobile, melalui WhatsApp di nomor 0811-1234-5678, atau langsung datang ke loket pendaftaran di Lantai 1. Bawa KTP, kartu BPJS atau asuransi, dan rujukan jika ada. Loket pendaftaran buka Senin sampai Minggu pukul 06:00-21:00."
+  },
+  {
+    "id": "FAQ-003",
+    "tipe": "informasi",
+    "topik": "Pembayaran",
+    "judul": "Metode Pembayaran",
+    "deskripsi": "Rumah Sakit Sehat Selalu menerima pembayaran tunai, kartu debit, kartu kredit (Visa, Mastercard, JCB), QRIS, BPJS Kesehatan, dan asuransi swasta seperti Allianz, Prudential, AXA, Mandiri Inhealth, dan Sinarmas. Pembayaran dapat dilakukan di kasir Lantai 1 yang buka 24 jam."
+  },
+  {
+    "id": "FAQ-004",
+    "tipe": "informasi",
+    "topik": "Kontak",
+    "judul": "Kontak dan Lokasi",
+    "deskripsi": "Rumah Sakit Sehat Selalu beralamat di Jl. Sehat Sentosa No. 100, Jakarta Selatan 12345. Nomor telepon utama (021) 555-1234, IGD (021) 555-9999, WhatsApp 0811-1234-5678, email info@rssehatselalu.id, website www.rssehatselalu.id. Buka 24 jam setiap hari termasuk hari libur nasional."
+  },
+  {
+    "id": "FAQ-005",
+    "tipe": "informasi",
+    "topik": "BPJS Kesehatan",
+    "judul": "Pelayanan BPJS Kesehatan",
+    "deskripsi": "Rumah Sakit Sehat Selalu merupakan rumah sakit rujukan tingkat lanjutan yang bekerjasama dengan BPJS Kesehatan. Pasien BPJS wajib membawa kartu BPJS aktif dan surat rujukan dari Faskes Tingkat 1 (Puskesmas/Klinik). Untuk kasus gawat darurat, pasien BPJS dapat langsung ke IGD tanpa rujukan. Loket BPJS di Lantai 1 buka Senin sampai Sabtu pukul 07:00-15:00."
+  },
+  {
+    "id": "FAQ-006",
+    "tipe": "informasi",
+    "topik": "Vaksinasi",
+    "judul": "Layanan Vaksinasi",
+    "deskripsi": "Rumah Sakit Sehat Selalu menyediakan layanan vaksinasi anak (BCG, Hepatitis B, DPT, Polio, Campak, MMR), vaksinasi dewasa (Influenza, Hepatitis B, HPV, Tetanus), dan vaksinasi perjalanan (Meningitis, Yellow Fever, Tifoid). Layanan vaksinasi tersedia di Poliklinik Anak untuk anak dan Poliklinik Penyakit Dalam untuk dewasa. Reservasi dapat dilakukan via WhatsApp 0811-1234-5678."
+  },
+  {
+    "id": "DOC-011",
+    "tipe": "dokter",
+    "nama": "dr. Kartika Sari, Sp.KK",
+    "spesialisasi": "Kulit dan Kelamin",
+    "pengalaman_tahun": 9,
+    "jadwal_praktek": "Senin-Jumat 14:00-19:00",
+    "ruang": "Poliklinik Kulit Lt. 2",
+    "deskripsi": "dr. Kartika Sari, Sp.KK adalah dokter spesialis kulit dan kelamin dengan pengalaman 9 tahun. Menangani jerawat, eksim, psoriasis, alergi kulit, infeksi jamur, kutil, dan perawatan estetika dasar. Praktek setiap Senin sampai Jumat pukul 14:00-19:00 di Poliklinik Kulit Lantai 2 Rumah Sakit Sehat Selalu."
+  },
+  {
+    "id": "DOC-012",
+    "tipe": "dokter",
+    "nama": "dr. Lukman Hakim, Sp.OT",
+    "spesialisasi": "Ortopedi dan Traumatologi",
+    "pengalaman_tahun": 13,
+    "jadwal_praktek": "Senin, Rabu, Jumat 09:00-15:00",
+    "ruang": "Poliklinik Ortopedi Lt. 4",
+    "deskripsi": "dr. Lukman Hakim, Sp.OT adalah dokter spesialis ortopedi dan traumatologi dengan pengalaman 13 tahun. Menangani patah tulang, dislokasi sendi, cedera olahraga, osteoarthritis lutut, hernia nukleus pulposus (HNP), dan operasi penggantian sendi. Praktek setiap Senin, Rabu, dan Jumat pukul 09:00-15:00 di Poliklinik Ortopedi Lantai 4."
+  },
+  {
+    "id": "PAS-006",
+    "tipe": "pasien",
+    "nama": "Gita Permatasari",
+    "umur": 52,
+    "jenis_kelamin": "Perempuan",
+    "alamat": "Jl. Cendana No. 33, Tangerang",
+    "no_rekam_medis": "RM-2024-00006",
+    "diagnosa_utama": "Gagal Ginjal Kronik Stadium 5",
+    "deskripsi": "Pasien Gita Permatasari, perempuan berusia 52 tahun, dengan nomor rekam medis RM-2024-00006 didiagnosa Gagal Ginjal Kronik Stadium 5. Menjalani hemodialisis (cuci darah) rutin dua kali seminggu di Unit Hemodialisis Lantai 4 menggunakan BPJS Kesehatan. Beralamat di Jl. Cendana No. 33, Tangerang."
+  },
+  {
+    "id": "LAY-009",
+    "tipe": "layanan",
+    "nama_layanan": "Poliklinik Spesialis",
+    "kategori": "Layanan Rawat Jalan",
+    "jam_operasional": "Senin-Sabtu 08:00-20:00",
+    "lokasi": "Lantai 2-4",
+    "biaya_estimasi": "Rp 200.000 - Rp 500.000 per kunjungan",
+    "deskripsi": "Layanan Poliklinik Spesialis Rumah Sakit Sehat Selalu mencakup poliklinik penyakit dalam, anak, jantung, kandungan, bedah, mata, saraf, THT, kulit, ortopedi, dan gigi. Beroperasi setiap Senin sampai Sabtu pukul 08:00-20:00 di Lantai 2 sampai Lantai 4. Biaya konsultasi Rp 200.000 sampai Rp 500.000 per kunjungan tergantung spesialisasi dokter."
+  },
+  {
+    "id": "OBT-006",
+    "tipe": "obat",
+    "nama_obat": "Insulin Novorapid 100IU/ml",
+    "kategori": "Antidiabetes Injeksi",
+    "bentuk_sediaan": "Pen Injeksi",
+    "indikasi": "Diabetes Melitus tipe 1 dan 2 yang membutuhkan insulin",
+    "harga": "Rp 180.000/pen",
+    "deskripsi": "Insulin Novorapid 100IU/ml adalah insulin kerja cepat (rapid acting) untuk pasien Diabetes Melitus tipe 1 dan tipe 2 yang membutuhkan kontrol gula darah dengan insulin. Tersedia dalam bentuk pen injeksi dengan harga Rp 180.000 per pen di Apotek Rumah Sakit Sehat Selalu. Disuntikkan 5-10 menit sebelum makan."
+  },
+  {
+    "id": "FAQ-007",
+    "tipe": "informasi",
+    "topik": "Reservasi Online",
+    "judul": "Reservasi Janji Temu Dokter Online",
+    "deskripsi": "Reservasi janji temu dokter di Rumah Sakit Sehat Selalu dapat dilakukan online melalui aplikasi mobile RS Sehat Selalu (Android/iOS), website www.rssehatselalu.id, atau WhatsApp 0811-1234-5678. Pasien dapat memilih dokter, jadwal, dan poliklinik yang diinginkan. Konfirmasi reservasi dikirim via SMS dan email maksimal 30 menit setelah pendaftaran. Reservasi gratis tanpa biaya tambahan."
+  },
+  {
+    "id": "DOC-013",
+    "tipe": "dokter",
+    "nama": "dr. Maya Anindita, Sp.P",
+    "spesialisasi": "Paru",
+    "pengalaman_tahun": 10,
+    "jadwal_praktek": "Senin-Kamis 09:00-15:00",
+    "ruang": "Poliklinik Paru Lt. 3",
+    "deskripsi": "dr. Maya Anindita, Sp.P adalah dokter spesialis paru dengan pengalaman 10 tahun. Menangani asma, PPOK (Penyakit Paru Obstruktif Kronik), tuberkulosis (TB Paru), pneumonia, dan kanker paru. Praktek setiap Senin sampai Kamis pukul 09:00-15:00 di Poliklinik Paru Lantai 3 Rumah Sakit Sehat Selalu."
+  },
+  {
+    "id": "DOC-014",
+    "tipe": "dokter",
+    "nama": "dr. Nanda Pratiwi, Sp.KJ",
+    "spesialisasi": "Kedokteran Jiwa",
+    "pengalaman_tahun": 8,
+    "jadwal_praktek": "Selasa-Sabtu 10:00-16:00",
+    "ruang": "Poliklinik Jiwa Lt. 5",
+    "deskripsi": "dr. Nanda Pratiwi, Sp.KJ adalah dokter spesialis kedokteran jiwa (psikiater) dengan pengalaman 8 tahun. Menangani depresi, gangguan kecemasan, gangguan bipolar, skizofrenia, insomnia, dan konseling psikiatri. Praktek setiap Selasa sampai Sabtu pukul 10:00-16:00 di Poliklinik Jiwa Lantai 5. Konsultasi bersifat rahasia."
+  },
+  {
+    "id": "DOC-015",
+    "tipe": "dokter",
+    "nama": "dr. Oka Mahendra, Sp.U",
+    "spesialisasi": "Urologi",
+    "pengalaman_tahun": 11,
+    "jadwal_praktek": "Senin-Rabu 13:00-19:00",
+    "ruang": "Poliklinik Urologi Lt. 4",
+    "deskripsi": "dr. Oka Mahendra, Sp.U adalah dokter spesialis urologi dengan pengalaman 11 tahun. Menangani batu ginjal, batu saluran kemih, pembesaran prostat (BPH), kanker prostat, infeksi saluran kemih, dan disfungsi ereksi. Praktek setiap Senin sampai Rabu pukul 13:00-19:00 di Poliklinik Urologi Lantai 4."
+  },
+  {
+    "id": "DOC-016",
+    "tipe": "dokter",
+    "nama": "dr. Putri Maharani, Sp.GK",
+    "spesialisasi": "Gizi Klinik",
+    "pengalaman_tahun": 6,
+    "jadwal_praktek": "Senin-Jumat 08:00-14:00",
+    "ruang": "Poliklinik Gizi Lt. 2",
+    "deskripsi": "dr. Putri Maharani, Sp.GK adalah dokter spesialis gizi klinik dengan pengalaman 6 tahun. Memberikan konsultasi diet untuk obesitas, diabetes, hipertensi, kolesterol tinggi, asam urat, dan diet khusus pasien rawat inap. Praktek setiap Senin sampai Jumat pukul 08:00-14:00 di Poliklinik Gizi Lantai 2."
+  },
+  {
+    "id": "DOC-017",
+    "tipe": "dokter",
+    "nama": "dr. Rizki Hidayat, Sp.An",
+    "spesialisasi": "Anestesiologi",
+    "pengalaman_tahun": 12,
+    "jadwal_praktek": "Sesuai jadwal operasi",
+    "ruang": "Kamar Operasi Lt. 6",
+    "deskripsi": "dr. Rizki Hidayat, Sp.An adalah dokter spesialis anestesiologi dengan pengalaman 12 tahun. Bertugas memberikan pembiusan untuk operasi caesar, operasi bedah umum, operasi ortopedi, dan tindakan medis yang membutuhkan anestesi. Standby di Kamar Operasi Lantai 6 sesuai jadwal pembedahan terjadwal maupun emergensi 24 jam."
+  },
+  {
+    "id": "DOC-018",
+    "tipe": "dokter",
+    "nama": "dr. Sinta Ayuningtyas, Sp.Rad",
+    "spesialisasi": "Radiologi",
+    "pengalaman_tahun": 9,
+    "jadwal_praktek": "Senin-Sabtu 08:00-16:00",
+    "ruang": "Instalasi Radiologi Lt. 1",
+    "deskripsi": "dr. Sinta Ayuningtyas, Sp.Rad adalah dokter spesialis radiologi dengan pengalaman 9 tahun. Membaca dan menginterpretasi hasil pemeriksaan Rontgen, USG, CT-Scan, MRI, dan mammografi. Bertugas di Instalasi Radiologi Lantai 1 setiap Senin sampai Sabtu pukul 08:00-16:00. Hasil bacaan dapat diakses melalui sistem PACS rumah sakit."
+  },
+  {
+    "id": "DOC-019",
+    "tipe": "dokter",
+    "nama": "dr. Tri Wibowo, Sp.OG (K)",
+    "spesialisasi": "Fertilitas dan Endokrinologi Reproduksi",
+    "pengalaman_tahun": 16,
+    "jadwal_praktek": "Selasa, Kamis 10:00-17:00",
+    "ruang": "Klinik Fertilitas Lt. 3",
+    "deskripsi": "dr. Tri Wibowo, Sp.OG (K) adalah dokter konsultan fertilitas dan endokrinologi reproduksi dengan pengalaman 16 tahun. Menangani program kehamilan, inseminasi buatan, bayi tabung (IVF), gangguan hormon reproduksi, dan endometriosis. Praktek setiap Selasa dan Kamis pukul 10:00-17:00 di Klinik Fertilitas Lantai 3."
+  },
+  {
+    "id": "DOC-020",
+    "tipe": "dokter",
+    "nama": "dr. Umar Faruq, Sp.PK",
+    "spesialisasi": "Patologi Klinik",
+    "pengalaman_tahun": 10,
+    "jadwal_praktek": "Senin-Sabtu 07:00-15:00",
+    "ruang": "Laboratorium Klinik Lt. 1",
+    "deskripsi": "dr. Umar Faruq, Sp.PK adalah dokter spesialis patologi klinik dengan pengalaman 10 tahun. Mengawasi pemeriksaan laboratorium darah, urine, feses, kimia darah, mikrobiologi, hematologi, dan imunologi. Bertugas di Laboratorium Klinik Lantai 1 setiap Senin sampai Sabtu pukul 07:00-15:00. Memvalidasi hasil lab sebelum dikirim ke dokter perujuk."
+  },
+  {
+    "id": "PAS-007",
+    "tipe": "pasien",
+    "nama": "Hadi Wijaya",
+    "umur": 38,
+    "jenis_kelamin": "Laki-laki",
+    "alamat": "Jl. Sawo No. 22, Bekasi",
+    "no_rekam_medis": "RM-2024-00007",
+    "diagnosa_utama": "Tuberkulosis Paru",
+    "deskripsi": "Pasien Hadi Wijaya, laki-laki berusia 38 tahun, dengan nomor rekam medis RM-2024-00007 didiagnosa Tuberkulosis Paru (TB Paru) BTA positif. Sedang menjalani pengobatan OAT (Obat Anti Tuberkulosis) kategori 1 selama 6 bulan dengan dr. Maya Anindita, Sp.P. Beralamat di Jl. Sawo No. 22, Bekasi."
+  },
+  {
+    "id": "PAS-008",
+    "tipe": "pasien",
+    "nama": "Indah Permata",
+    "umur": 26,
+    "jenis_kelamin": "Perempuan",
+    "alamat": "Jl. Flamboyan No. 9, Bogor",
+    "no_rekam_medis": "RM-2024-00008",
+    "diagnosa_utama": "Gangguan Kecemasan Umum",
+    "deskripsi": "Pasien Indah Permata, perempuan berusia 26 tahun, dengan nomor rekam medis RM-2024-00008 didiagnosa Gangguan Kecemasan Umum (Generalized Anxiety Disorder). Menjalani konsultasi rutin dan terapi farmakologi dengan dr. Nanda Pratiwi, Sp.KJ di Poliklinik Jiwa. Beralamat di Jl. Flamboyan No. 9, Bogor."
+  },
+  {
+    "id": "PAS-009",
+    "tipe": "pasien",
+    "nama": "Joko Prasetyo",
+    "umur": 55,
+    "jenis_kelamin": "Laki-laki",
+    "alamat": "Jl. Kemboja No. 14, Jakarta Utara",
+    "no_rekam_medis": "RM-2024-00009",
+    "diagnosa_utama": "Batu Ginjal",
+    "deskripsi": "Pasien Joko Prasetyo, laki-laki berusia 55 tahun, dengan nomor rekam medis RM-2024-00009 didiagnosa Batu Ginjal (Nefrolitiasis) ukuran 8mm pada ginjal kanan. Telah menjalani prosedur ESWL (Extracorporeal Shock Wave Lithotripsy) oleh dr. Oka Mahendra, Sp.U. Beralamat di Jl. Kemboja No. 14, Jakarta Utara."
+  },
+  {
+    "id": "PAS-010",
+    "tipe": "pasien",
+    "nama": "Kirana Dewi",
+    "umur": 34,
+    "jenis_kelamin": "Perempuan",
+    "alamat": "Jl. Tulip No. 6, Jakarta Selatan",
+    "no_rekam_medis": "RM-2024-00010",
+    "diagnosa_utama": "Infertilitas Primer",
+    "deskripsi": "Pasien Kirana Dewi, perempuan berusia 34 tahun, dengan nomor rekam medis RM-2024-00010 dengan diagnosa infertilitas primer. Sedang menjalani program fertilitas dan persiapan IVF (bayi tabung) dengan dr. Tri Wibowo, Sp.OG (K) di Klinik Fertilitas. Beralamat di Jl. Tulip No. 6, Jakarta Selatan."
+  },
+  {
+    "id": "LAY-010",
+    "tipe": "layanan",
+    "nama_layanan": "Klinik Fertilitas / Bayi Tabung",
+    "kategori": "Layanan Khusus",
+    "jam_operasional": "Senin-Jumat 09:00-17:00",
+    "lokasi": "Lantai 3",
+    "biaya_estimasi": "Rp 50.000.000 - Rp 100.000.000 per siklus IVF",
+    "deskripsi": "Klinik Fertilitas Rumah Sakit Sehat Selalu menyediakan layanan program kehamilan, inseminasi buatan, dan bayi tabung (IVF). Beroperasi setiap Senin sampai Jumat pukul 09:00-17:00 di Lantai 3. Biaya program IVF berkisar Rp 50.000.000 sampai Rp 100.000.000 per siklus tergantung paket dan kebutuhan pasien. Konsultasi awal gratis."
+  },
+  {
+    "id": "LAY-011",
+    "tipe": "layanan",
+    "nama_layanan": "Bank Darah",
+    "kategori": "Penunjang Medis",
+    "jam_operasional": "24 jam",
+    "lokasi": "Lantai 1",
+    "biaya_estimasi": "Rp 360.000 per kantong darah",
+    "deskripsi": "Bank Darah Rumah Sakit Sehat Selalu beroperasi 24 jam di Lantai 1 menyediakan stok darah PRC (Packed Red Cell), WB (Whole Blood), TC (Thrombocyte Concentrate), dan FFP (Fresh Frozen Plasma). Bekerjasama dengan PMI untuk pasokan darah. Biaya pengganti pengolahan darah Rp 360.000 per kantong, dapat ditanggung BPJS."
+  },
+  {
+    "id": "LAY-012",
+    "tipe": "layanan",
+    "nama_layanan": "ICU (Intensive Care Unit)",
+    "kategori": "Perawatan Intensif",
+    "jam_operasional": "24 jam",
+    "lokasi": "Lantai 6",
+    "biaya_estimasi": "Rp 2.500.000 - Rp 5.000.000 per hari",
+    "deskripsi": "Unit Perawatan Intensif (ICU) Rumah Sakit Sehat Selalu beroperasi 24 jam di Lantai 6 dengan kapasitas 12 tempat tidur dilengkapi ventilator, monitor pasien, syringe pump, dan defibrillator. Dirancang untuk pasien kritis seperti gagal napas, syok, sepsis, dan pasca operasi besar. Biaya Rp 2.500.000 sampai Rp 5.000.000 per hari, dapat ditanggung BPJS dengan ketentuan."
+  },
+  {
+    "id": "LAY-013",
+    "tipe": "layanan",
+    "nama_layanan": "NICU (Neonatal Intensive Care Unit)",
+    "kategori": "Perawatan Intensif",
+    "jam_operasional": "24 jam",
+    "lokasi": "Lantai 3",
+    "biaya_estimasi": "Rp 2.000.000 - Rp 4.500.000 per hari",
+    "deskripsi": "Unit Perawatan Intensif Neonatal (NICU) Rumah Sakit Sehat Selalu beroperasi 24 jam di Lantai 3 menangani bayi baru lahir prematur, BBLR (Berat Badan Lahir Rendah), asfiksia, dan kelainan kongenital. Dilengkapi inkubator, ventilator neonatal, fototerapi, dan monitoring 24 jam. Biaya Rp 2.000.000 sampai Rp 4.500.000 per hari."
+  },
+  {
+    "id": "LAY-014",
+    "tipe": "layanan",
+    "nama_layanan": "Ambulans",
+    "kategori": "Layanan Darurat",
+    "jam_operasional": "24 jam",
+    "lokasi": "IGD Lt. 1",
+    "biaya_estimasi": "Rp 200.000 - Rp 1.500.000 tergantung jarak",
+    "deskripsi": "Layanan Ambulans Rumah Sakit Sehat Selalu tersedia 24 jam dengan 5 unit ambulans yang dilengkapi peralatan resusitasi, oksigen, defibrillator, dan tenaga medis terlatih. Dapat dipanggil melalui hotline IGD 0800-1234-9999. Biaya Rp 200.000 sampai Rp 1.500.000 tergantung jarak dan jenis ambulans (basic atau advanced life support)."
+  },
+  {
+    "id": "OBT-007",
+    "tipe": "obat",
+    "nama_obat": "Salbutamol Inhaler 100mcg",
+    "kategori": "Bronkodilator",
+    "bentuk_sediaan": "Inhaler",
+    "indikasi": "Asma dan PPOK",
+    "harga": "Rp 85.000/inhaler",
+    "deskripsi": "Salbutamol Inhaler 100mcg adalah bronkodilator kerja cepat untuk meredakan serangan asma akut dan gejala PPOK (Penyakit Paru Obstruktif Kronik). Tersedia dalam bentuk inhaler dengan harga Rp 85.000 per inhaler di Apotek Rumah Sakit Sehat Selalu. Digunakan saat sesak napas dengan dosis 1-2 semprot."
+  },
+  {
+    "id": "OBT-008",
+    "tipe": "obat",
+    "nama_obat": "Simvastatin 20mg",
+    "kategori": "Antihiperlipidemia",
+    "bentuk_sediaan": "Tablet",
+    "indikasi": "Kolesterol tinggi",
+    "harga": "Rp 800/tablet",
+    "deskripsi": "Simvastatin 20mg adalah obat golongan statin untuk menurunkan kadar kolesterol total dan LDL pada pasien hiperkolesterolemia. Tersedia dalam bentuk tablet dengan harga Rp 800 per tablet di Apotek Rumah Sakit Sehat Selalu. Diminum sekali sehari pada malam hari setelah makan."
+  },
+  {
+    "id": "OBT-009",
+    "tipe": "obat",
+    "nama_obat": "Ibuprofen 400mg",
+    "kategori": "NSAID",
+    "bentuk_sediaan": "Tablet",
+    "indikasi": "Nyeri dan peradangan",
+    "harga": "Rp 600/tablet",
+    "deskripsi": "Ibuprofen 400mg adalah obat anti-inflamasi nonsteroid (NSAID) untuk meredakan nyeri ringan sampai sedang seperti nyeri haid, nyeri sendi, sakit gigi, dan demam. Tersedia dalam bentuk tablet dengan harga Rp 600 per tablet di Apotek Rumah Sakit Sehat Selalu. Diminum setelah makan untuk mengurangi iritasi lambung."
+  },
+  {
+    "id": "OBT-010",
+    "tipe": "obat",
+    "nama_obat": "Cetirizine 10mg",
+    "kategori": "Antihistamin",
+    "bentuk_sediaan": "Tablet",
+    "indikasi": "Alergi",
+    "harga": "Rp 500/tablet",
+    "deskripsi": "Cetirizine 10mg adalah antihistamin generasi kedua untuk mengatasi gejala alergi seperti rhinitis alergi, urtikaria (biduran), gatal-gatal, dan bersin-bersin. Tersedia dalam bentuk tablet dengan harga Rp 500 per tablet di Apotek Rumah Sakit Sehat Selalu. Diminum sekali sehari, efek minimal mengantuk."
+  },
+  {
+    "id": "OBT-011",
+    "tipe": "obat",
+    "nama_obat": "Captopril 25mg",
+    "kategori": "Antihipertensi (ACE Inhibitor)",
+    "bentuk_sediaan": "Tablet",
+    "indikasi": "Hipertensi dan gagal jantung",
+    "harga": "Rp 400/tablet",
+    "deskripsi": "Captopril 25mg adalah obat antihipertensi golongan ACE Inhibitor untuk menurunkan tekanan darah tinggi dan terapi gagal jantung. Tersedia dalam bentuk tablet dengan harga Rp 400 per tablet di Apotek Rumah Sakit Sehat Selalu. Diminum 2-3 kali sehari saat perut kosong, 1 jam sebelum makan."
+  },
+  {
+    "id": "OBT-012",
+    "tipe": "obat",
+    "nama_obat": "Vitamin B Kompleks",
+    "kategori": "Suplemen",
+    "bentuk_sediaan": "Tablet",
+    "indikasi": "Defisiensi vitamin B",
+    "harga": "Rp 250/tablet",
+    "deskripsi": "Vitamin B Kompleks adalah suplemen multivitamin yang mengandung vitamin B1, B2, B3, B5, B6, B12, biotin, dan asam folat. Berguna untuk kesehatan saraf, metabolisme energi, dan pencegahan anemia. Tersedia dalam bentuk tablet dengan harga Rp 250 per tablet di Apotek Rumah Sakit Sehat Selalu. Diminum sekali sehari setelah makan."
+  },
+  {
+    "id": "FAQ-008",
+    "tipe": "informasi",
+    "topik": "Asuransi",
+    "judul": "Daftar Asuransi yang Diterima",
+    "deskripsi": "Rumah Sakit Sehat Selalu menerima berbagai asuransi kesehatan swasta antara lain Allianz, Prudential, AXA Mandiri, Manulife, AIA, Sinarmas MSIG, BNI Life, Mandiri Inhealth, Cigna, Generali, dan Tokio Marine. Pasien wajib membawa kartu asuransi dan KTP saat berobat. Untuk klaim cashless, pasien harus konfirmasi ke loket asuransi di Lantai 1 sebelum tindakan medis dilakukan."
+  },
+  {
+    "id": "FAQ-009",
+    "tipe": "informasi",
+    "topik": "Donor Darah",
+    "judul": "Kegiatan Donor Darah",
+    "deskripsi": "Rumah Sakit Sehat Selalu menyelenggarakan kegiatan donor darah rutin setiap Sabtu pertama dan ketiga setiap bulan pukul 09:00-13:00 di Aula Lantai 1. Bekerjasama dengan PMI Pusat. Pendonor mendapat snack, multivitamin, dan sertifikat donor. Persyaratan: usia 17-65 tahun, berat badan minimal 50 kg, tekanan darah normal, hemoglobin minimal 12.5 g/dL. Pendaftaran via WhatsApp 0811-1234-5678."
+  },
+  {
+    "id": "FAQ-010",
+    "tipe": "informasi",
+    "topik": "Fasilitas Umum",
+    "judul": "Fasilitas Umum Rumah Sakit",
+    "deskripsi": "Rumah Sakit Sehat Selalu menyediakan fasilitas umum berupa lahan parkir luas (kapasitas 500 mobil dan 200 motor), masjid di Lantai 2, kantin di Lantai 1 yang buka 06:00-22:00, ATM Mandiri, BCA, dan BNI di Lobby Lantai 1, mini market 24 jam, ruang menyusui (laktasi), area bermain anak di Poliklinik Anak, dan akses WiFi gratis di seluruh area rumah sakit dengan password yang dapat diminta di Information Desk."
+  },
+  {
+    "id": "FAQ-011",
+    "tipe": "informasi",
+    "topik": "Ruang Operasi",
+    "judul": "Fasilitas Kamar Operasi",
+    "deskripsi": "Kamar Operasi Rumah Sakit Sehat Selalu terdiri dari 6 ruang operasi modern di Lantai 6 yang beroperasi 24 jam untuk operasi terjadwal dan emergensi. Dilengkapi alat bedah laparoskopi, C-arm fluoroscopy, mesin anestesi modern, dan sistem laminar airflow steril. Ditangani tim multidisiplin dokter spesialis bedah, anestesi, dan perawat kamar bedah bersertifikat."
+  },
+  {
+    "id": "FAQ-012",
+    "tipe": "informasi",
+    "topik": "Layanan Home Care",
+    "judul": "Home Care / Perawatan di Rumah",
+    "deskripsi": "Layanan Home Care Rumah Sakit Sehat Selalu menyediakan perawatan medis di rumah meliputi infus, suntik, ganti perban luka, perawatan luka diabetes, fisioterapi rumah, dan pemasangan kateter. Tersedia paket harian dan bulanan dengan biaya mulai Rp 250.000 per kunjungan. Pemesanan via aplikasi mobile atau WhatsApp 0811-1234-5678. Tim home care siap melayani area Jabodetabek."
+  }
+]
